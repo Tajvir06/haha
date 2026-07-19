@@ -1,0 +1,1086 @@
+/* ===================================================
+   HAPPY BIRTHDAY BINNI
+   STYLE.CSS (PART 1)
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow:hidden;
+    background:#040714;
+    color:white;
+}
+
+/* ================= PAGES ================= */
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.8s ease;
+    padding:30px;
+}
+
+.page.active{
+    opacity:1;
+    visibility:visible;
+}
+
+/* ================= STAR BACKGROUND ================= */
+
+.stars,
+.twinkling{
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    z-index:-2;
+}
+
+.stars{
+    background:#040714;
+}
+
+.stars::before{
+    content:"";
+    position:absolute;
+    width:3px;
+    height:3px;
+    border-radius:50%;
+    background:white;
+
+    box-shadow:
+
+    50px 80px white,
+    130px 160px white,
+    250px 70px white,
+    320px 250px white,
+    400px 100px white,
+    550px 220px white,
+    650px 180px white,
+    750px 70px white,
+    850px 250px white,
+    950px 120px white,
+
+    100px 500px white,
+    260px 600px white,
+    470px 530px white,
+    640px 420px white,
+    820px 540px white,
+    1050px 650px white,
+    1200px 450px white,
+    1350px 550px white,
+    1450px 320px white,
+
+    1600px 180px white,
+    1750px 380px white,
+    1800px 600px white;
+}
+
+.twinkling{
+    animation:twinkle 6s infinite alternate;
+}
+
+@keyframes twinkle{
+
+    from{
+        opacity:.35;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* ================= GLASS EFFECT ================= */
+
+.glass{
+
+    width:90%;
+    max-width:700px;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 10px 50px rgba(0,0,0,.5);
+
+    text-align:center;
+
+}
+
+/* ================= HEADINGS ================= */
+
+h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    font-weight:700;
+
+}
+
+h2{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+h3{
+
+    color:#ffd54f;
+
+    margin-bottom:15px;
+
+    letter-spacing:2px;
+
+}
+
+.title{
+
+    margin-bottom:40px;
+
+    text-align:center;
+
+}
+
+/* ================= PARAGRAPH ================= */
+
+p{
+
+    line-height:1.8;
+
+    font-size:19px;
+
+    color:#eeeeee;
+
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+    margin-top:40px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:linear-gradient(45deg,#4facfe,#00f2fe);
+
+    color:white;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.45);
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/* ================= TYPING ================= */
+
+#typing{
+
+    min-height:220px;
+
+    text-align:left;
+
+    font-size:22px;
+
+    white-space:pre-line;
+
+}
+
+/* ================= GALLERY ================= */
+
+.slider{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:30px;
+
+    width:100%;
+
+}
+
+.slide{
+
+    width:650px;
+
+    max-width:90%;
+
+    height:430px;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    background:white;
+
+    box-shadow:
+
+    0 15px 45px rgba(0,0,0,.45);
+
+}
+
+.slide img{
+
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    background:#111;
+    border-radius:20px;
+}
+
+}
+
+.slide img:hover{
+
+    transform:scale(1.03);
+
+}
+
+.slideBtn{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    font-size:30px;
+
+    padding:0;
+
+}
+
+.galleryText{
+
+    margin-top:35px;
+
+    text-align:center;
+
+}
+
+/* ================= FLOATING BALLOONS ================= */
+
+.balloons{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+.balloons span{
+
+    position:absolute;
+
+    bottom:-120px;
+
+    font-size:45px;
+
+    animation:floatUp linear infinite;
+
+}
+
+.balloons span:nth-child(1){
+
+    left:8%;
+    animation-duration:12s;
+}
+
+.balloons span:nth-child(2){
+
+    left:28%;
+    animation-duration:16s;
+}
+
+.balloons span:nth-child(3){
+
+    left:50%;
+    animation-duration:14s;
+}
+
+.balloons span:nth-child(4){
+
+    left:72%;
+    animation-duration:18s;
+}
+
+.balloons span:nth-child(5){
+
+    left:90%;
+    animation-duration:13s;
+}
+
+@keyframes floatUp{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+/* ===================================================
+   HAPPY BIRTHDAY BINNI
+   STYLE.CSS (PART 2)
+=================================================== */
+
+
+/* ================= MEMORY WALL ================= */
+
+.cards{
+    width:100%;
+    max-width:1100px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-top:20px;
+}
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    font-size:19px;
+
+    line-height:1.7;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+    background:rgba(255,255,255,.14);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.4);
+
+}
+
+/* ================= LETTER ================= */
+
+.letter{
+
+    width:90%;
+
+    max-width:900px;
+
+    max-height:85vh;
+
+    overflow-y:auto;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.letter h1{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    color:#ffd86b;
+
+}
+
+.letter p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#f5f5f5;
+
+}
+
+.letter::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.letter::-webkit-scrollbar-thumb{
+
+    background:#4facfe;
+
+    border-radius:20px;
+
+}
+
+/* ================= NEXT BUTTON ================= */
+
+.nextBtn{
+
+    margin-top:40px;
+
+}
+
+/* ================= PAGE ANIMATION ================= */
+
+.page{
+
+    transform:scale(.97);
+
+}
+
+.page.active{
+
+    transform:scale(1);
+
+}
+
+/* ================= FADE ANIMATION ================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.glass{
+
+    animation:fadeUp 1s ease;
+
+}
+
+.card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.letter{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ================= IMAGE ANIMATION ================= */
+
+.slide img{
+
+    animation:zoomImage 15s linear infinite alternate;
+
+}
+
+@keyframes zoomImage{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+/* ================= TITLES ================= */
+
+.title{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 15px rgba(255,255,255,.25);
+
+}
+
+/* ================= SMALL GLOW ================= */
+
+h1,h2{
+
+    text-shadow:
+
+    0 0 20px rgba(255,255,255,.18);
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+    h1{
+
+        font-size:38px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    p{
+
+        font-size:17px;
+
+    }
+
+    .glass{
+
+        padding:30px;
+
+    }
+
+    .slide{
+
+        height:300px;
+
+    }
+
+    .slider{
+
+        gap:15px;
+
+    }
+
+    .slideBtn{
+
+        width:50px;
+
+        height:50px;
+
+        font-size:24px;
+
+    }
+
+    .title{
+
+        font-size:34px;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .letter{
+
+        padding:30px;
+
+    }
+
+    .letter p{
+
+        font-size:17px;
+
+    }
+
+}
+
+/* ================= EXTRA SMALL PHONES ================= */
+
+@media(max-width:500px){
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    h2{
+
+        font-size:23px;
+
+    }
+
+    .glass{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    #typing{
+
+        font-size:18px;
+
+        min-height:250px;
+
+    }
+
+    .slide{
+
+        height:230px;
+
+    }
+
+    button{
+
+        width:100%;
+
+        padding:15px;
+
+        font-size:16px;
+
+    }
+
+}
+/* ===================================================
+   HAPPY BIRTHDAY BINNI
+   STYLE.CSS (PART 3)
+===================================================*/
+
+/* ================= CELEBRATION PAGE ================= */
+
+#celebration{
+    overflow:hidden;
+    position:relative;
+}
+
+.celebrate{
+    text-align:center;
+    z-index:5;
+    animation:fadeUp 1s ease;
+}
+
+.celebrate h1{
+    font-size:58px;
+    margin-bottom:10px;
+    color:#FFD54F;
+    text-shadow:0 0 25px rgba(255,213,79,.6);
+}
+
+.celebrate h2{
+    font-size:42px;
+    margin-bottom:40px;
+    color:white;
+    letter-spacing:4px;
+}
+
+.celebrate p{
+    margin-top:35px;
+    max-width:700px;
+    font-size:22px;
+}
+
+/* ================= CAKE ================= */
+
+.cake{
+    position:relative;
+
+    width:220px;
+    height:160px;
+
+    margin:auto;
+    margin-top:30px;
+    margin-bottom:25px;
+
+    background:linear-gradient(
+        to bottom,
+        #ffb3c7,
+        #ff7aa2
+    );
+
+    border-radius:15px 15px 8px 8px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,.35);
+}
+
+/* Cream */
+
+.cake::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:18px;
+    left:0;
+
+    width:100%;
+    height:18px;
+
+    background:white;
+
+    border-radius:20px;
+
+}
+
+.cake::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-18px;
+    left:-15px;
+
+    width:250px;
+    height:22px;
+
+    background:#ddd;
+
+    border-radius:50px;
+
+}
+
+/* ================= CANDLE ================= */
+
+.candle{
+
+    position:absolute;
+
+    top:-70px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:18px;
+    height:70px;
+
+    border-radius:20px;
+
+    background:
+    repeating-linear-gradient(
+        45deg,
+        white,
+        white 6px,
+        #87ceeb 6px,
+        #87ceeb 12px
+    );
+
+}
+
+.flame{
+
+    position:absolute;
+
+    left:50%;
+    top:-24px;
+
+    transform:translateX(-50%);
+
+    width:20px;
+    height:28px;
+
+    background:orange;
+
+    border-radius:50% 50% 50% 50%;
+
+    animation:flicker .15s infinite alternate;
+
+    box-shadow:
+
+    0 0 18px orange,
+    0 0 40px gold;
+
+}
+
+@keyframes flicker{
+
+    from{
+
+        transform:
+        translateX(-50%)
+        scale(1)
+        rotate(-2deg);
+
+    }
+
+    to{
+
+        transform:
+        translateX(-50%)
+        scale(1.12)
+        rotate(2deg);
+
+    }
+
+}
+
+/* ================= BLOW BUTTON ================= */
+
+#blowCandles{
+
+    margin-top:45px;
+
+    background:
+
+    linear-gradient(
+        45deg,
+        #ff9800,
+        #ff5722
+    );
+
+}
+
+#blowCandles:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/* ================= CONFETTI ================= */
+
+#confetti{
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ================= GLOWING STARS ================= */
+
+.stars::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.08),transparent 25%),
+    radial-gradient(circle at 80% 30%,rgba(79,172,254,.10),transparent 30%),
+    radial-gradient(circle at 60% 80%,rgba(255,255,255,.06),transparent 30%);
+
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4facfe;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#09101d;
+
+}
+
+/* ================= SELECTION ================= */
+
+::selection{
+
+    background:#4facfe;
+    color:white;
+
+}
+
+/* ================= FOOTER SPACE ================= */
+
+.page>*{
+
+    z-index:2;
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+    .celebrate h1{
+
+        font-size:36px;
+
+    }
+
+    .celebrate h2{
+
+        font-size:30px;
+
+    }
+
+    .celebrate p{
+
+        font-size:18px;
+
+        width:90%;
+
+        margin:auto;
+        margin-top:30px;
+
+    }
+
+    .cake{
+
+        transform:scale(.85);
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .celebrate h1{
+
+        font-size:28px;
+
+    }
+
+    .celebrate h2{
+
+        font-size:22px;
+
+    }
+
+    .cake{
+
+        transform:scale(.72);
+
+    }
+
+}
+
+/* ================= END ================= */

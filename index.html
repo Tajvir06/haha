@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Binni ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="stars"></div>
+<div class="twinkling"></div>
+
+<!-- ================= WELCOME SCREEN ================= -->
+
+<section id="welcome" class="page active">
+
+    <div class="glass">
+
+        <h3>✨ A Little Surprise ✨</h3>
+
+        <h1>Hey Binni 👋</h1>
+
+        <p>
+            I could've wished you like everyone else...
+            <br><br>
+            But our friendship deserves something different.
+        </p>
+
+        <button id="startBtn">
+            Open Your Surprise 🎁
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= MESSAGE SCREEN ================= -->
+
+<section id="message" class="page">
+
+    <div class="glass">
+
+        <h2>Before Anything...</h2>
+
+        <p id="typing"></p>
+
+        <button class="nextBtn" data-next="gallery">
+            Continue →
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= PHOTO GALLERY ================= -->
+
+<section id="gallery" class="page">
+
+    <h1 class="title">📸 Our Memories</h1>
+
+    <div class="slider">
+
+        <button class="slideBtn" id="prev">
+            ❮
+        </button>
+
+        <div class="slide">
+
+            <img id="slideImage"
+                src="images/1.jpg"
+                alt="Memory">
+
+        </div>
+
+        <button class="slideBtn" id="next">
+            ❯
+        </button>
+
+    </div>
+
+    <p class="galleryText">
+        Every picture has a story...
+        <br>
+        and every story has a smile.
+    </p>
+
+    <button class="nextBtn" data-next="memories">
+        Next →
+    </button>
+
+</section>
+
+<!-- ================= MEMORY WALL ================= -->
+
+<section id="memories" class="page">
+
+    <h1 class="title">
+        💙 Things I'll Always Remember
+    </h1>
+
+    <div class="cards">
+
+        <div class="card">
+            😂 Every random laugh we shared.
+        </div>
+
+        <div class="card">
+            🎧 Endless conversations.
+        </div>
+
+        <div class="card">
+            🤝 Being there whenever it mattered.
+        </div>
+
+        <div class="card">
+            🌍 The memories we've made together.
+        </div>
+
+        <div class="card">
+            ✨ Every inside joke only we understand.
+        </div>
+
+        <div class="card">
+            💯 Having a best friend like you.
+        </div>
+
+    </div>
+
+    <button class="nextBtn" data-next="letter">
+        Read Something →
+    </button>
+
+</section>
+
+<!-- ================= LETTER ================= -->
+
+<section id="letter" class="page">
+
+    <div class="letter">
+
+        <h1>💌 Happy Birthday Binni!</h1>
+
+        <p>
+
+            Dear Binni,
+
+            <br><br>
+
+            Happy 19th Birthday!
+
+            <br><br>
+
+            I wanted to wish you in a way that was a little
+            different because you're not just another friend.
+
+            <br><br>
+
+            Thank you for every laugh,
+            every conversation,
+            every random plan,
+            every joke,
+            and every memory we've shared.
+
+            <br><br>
+
+            Life becomes so much better when you have someone
+            who understands your weirdness...
+            and somehow matches it.
+
+            <br><br>
+
+            I hope this year brings you happiness,
+            success,
+            peace,
+            lots of adventures,
+            and countless reasons to smile.
+
+            <br><br>
+
+            Never stop being the amazing person you are.
+
+            <br><br>
+
+            Keep shining,
+            keep smiling,
+            and keep being yourself.
+
+            <br><br>
+
+            Happy Birthday once again!
+
+            <br><br>
+
+            — Tajvir ❤️
+
+        </p>
+
+    </div>
+
+    <button class="nextBtn" data-next="celebration">
+        Celebrate 🎉
+    </button>
+
+</section>
+
+<!-- ================= CELEBRATION ================= -->
+
+<section id="celebration" class="page">
+
+    <canvas id="confetti"></canvas>
+
+    <div class="celebrate">
+
+        <h1>
+            🎉 HAPPY 19TH BIRTHDAY 🎉
+        </h1>
+
+        <h2>
+            BINNI
+        </h2>
+
+        <div class="cake">
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+        </div>
+
+        <p>
+
+            May this year be filled with
+
+            happiness ❤️
+
+            laughter 😂
+
+            success 🌸
+
+            and unforgettable memories ✨
+
+        </p>
+
+        <button id="blowCandles">
+
+            Blow The Candle 🎂
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Floating Balloons -->
+
+<div class="balloons">
+
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+    <span>🎈</span>
+
+</div>
+
+<!-- Background Music (Optional)
+Replace assets/song.mp3 with your own song
+-->
+
+<audio id="music" loop>
+
+    <source src="assets/song.mp3" type="audio/mp3">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
